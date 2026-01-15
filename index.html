@@ -12,12 +12,20 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- 自定义样式（简单调整） -->
     <style>
-        /* 页面整体间距 */
-        body { padding-top: 50px; }
-        /* 模块间距 */
+        /* 页面整体间距：增大顶部内边距，让内容离顶部更远 */
+        body { padding-top: 80px; }
+        /* 模块间距：保持不变，可按需调整 */
         .section { margin-bottom: 50px; }
-        /* 标题样式 */
-        h1 { color: #2c3e50; }
+        /* 标题样式：新增顶部外边距，单独拉开标题和上方的距离 */
+        h1 { 
+          color: #2c3e50;
+          margin-top: 30px; /* 标题顶部额外增加30px间距，可改10/20/40px */
+        }
+        /* 二级标题也可同步调整（可选） */
+        h2 {
+          color: #2c3e50;
+          margin-top: 20px;
+        }
     </style>
 </head>
 <!-- 网页主体：显示在页面上的内容 -->
@@ -73,3 +81,4 @@
 </body>
 
 </html>
+
