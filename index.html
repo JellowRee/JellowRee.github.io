@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- 声明这是HTML5网页 -->
+<html lang="zh-CN">
+<!-- 网页头部：配置信息，不显示在页面上 -->
+<head>
+    <meta charset="UTF-8">
+    <!-- 适配手机端 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 网页标题（浏览器标签显示） -->
+    <title>我的生信研究成果</title>
+    <!-- 引入Bootstrap样式（一键美化，不用自己写CSS） -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 自定义样式（简单调整） -->
+    <style>
+        /* 页面整体间距 */
+        body { padding-top: 50px; }
+        /* 模块间距 */
+        .section { margin-bottom: 50px; }
+        /* 标题样式 */
+        h1 { color: #2c3e50; }
+    </style>
+</head>
+<!-- 网页主体：显示在页面上的内容 -->
+<body>
+    <!-- 导航栏（Bootstrap一键生成） -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">生信研究</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#intro">研究简介</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#figure">核心图表</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">联系方式</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 容器：控制内容宽度，居中显示 -->
+    <div class="container">
+        <!-- 1. 研究简介模块 -->
+        <div class="section" id="intro">
+            <h1>作物基因组GC含量分析</h1>
+            <p class="lead">本研究解析了水稻/玉米基因组的GC含量分布特征，为分子育种提供基础数据。</p>
+            <p>GC含量是基因组的核心特征之一，其分布与基因表达、表观修饰密切相关。本研究通过全基因组测序数据，系统分析了10个水稻品种的GC含量，发现抗病品种的启动子区域GC含量显著高于普通品种。</p>
+        </div>
+
+        <!-- 2. 核心图表模块 -->
+        <div class="section" id="figure">
+            <h2>核心结果图表</h2>
+            <!-- 图表展示（替换成你的图片链接即可） -->
+            <div class="card" style="width: 80%; margin: 0 auto;">
+                <img src="https://picsum.photos/800/400" class="card-img-top" alt="GC含量分布图">
+                <div class="card-body">
+                    <h5 class="card-title">图1：水稻基因组GC含量染色体分布</h5>
+                    <p class="card-text">不同染色体的GC含量存在显著差异，1号染色体长臂区域GC含量最高（~45%）。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. 联系方式模块 -->
+        <div class="section" id="contact">
+            <h2>联系方式</h2>
+            <ul class="list-group">
+                <li class="list-group-item">邮箱：your-email@xxx.com</li>
+                <li class="list-group-item">实验室：XX农业大学生物信息学实验室</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 引入Bootstrap脚本（让导航栏等交互生效） -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
